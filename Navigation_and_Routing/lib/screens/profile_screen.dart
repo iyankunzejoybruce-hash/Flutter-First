@@ -20,10 +20,10 @@ class ProfileScreen extends StatelessWidget {
             ),
             const SizedBox(height: 12),
             const Text(
-              'IYANKUNZE Jb Developer',
+              'irangabiye Developer',
               style: TextStyle(fontSize: 20, fontWeight: FontWeight.bold),
             ),
-            const Text('@iyankunzejb_dev', style: TextStyle(color: Colors.grey)),
+            const Text('@irangabiye_dev', style: TextStyle(color: Colors.grey)),
             const SizedBox(height: 24),
             SwitchListTile(
               title: const Text('Thème Sombre'),
